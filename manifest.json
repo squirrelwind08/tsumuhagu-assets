@@ -1,0 +1,12 @@
+{
+  "name": "つむはぐ希望休",
+  "short_name": "つむはぐ希望休",
+  "lang": "ja",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f5ef",
+  "theme_color": "#f2f5ef",
+  "icons": [{"src": "./tsumuhagu-icon.png", "sizes": "any", "type": "image/png", "purpose": "any"}]
+}
